@@ -35,7 +35,7 @@ export default function About() {
         {/* ด้านขวา */}
         <div className='w-1/2'>
           <h3 className='text-white text-xl font-bold'>
-            Hi, I’m Decha SAU. A passionate Full Stack Web
+            Hi, I'm Decha SAU. A passionate Full Stack Web
             <br />
             Developer based in Thailand.
           </h3>

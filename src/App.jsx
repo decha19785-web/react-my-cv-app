@@ -1,9 +1,9 @@
 import React from 'react';
-import { BrowserRouter, Routes,Route} from 'react-router-dom';
-import Home from './views/home';
-import About from './views/about';
-import Contact from './views/contact';
-import Portfolio from './views/portfolio';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Home from './views/Home';
+import About from './views/About';
+import Contact from './Contact';
+import Portfolio from './views/Portfolio';
 
 export default function App() {
   return (
