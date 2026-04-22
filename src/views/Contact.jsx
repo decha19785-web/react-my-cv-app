@@ -45,7 +45,7 @@ export default function Contact() {
         {/* 3.1 */}
         <div>
           <img src={img15} alt="img15" />
-          <span className='text-white'>ninninsau@gmail.com</span>
+          <span className='text-white'>decha19785@gmail.com</span>
         </div>
         {/* 3.2 */}
         <div>
